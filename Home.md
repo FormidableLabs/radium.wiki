@@ -17,7 +17,7 @@
 * [radium-plugin-prefix-all](https://www.npmjs.com/package/radium-plugin-prefix-all) - Radium plugin that adds all vendor prefixes
 * [radium-plugin-validity-pseudos](https://www.npmjs.com/package/radium-plugin-validity-pseudos) - Radium plugin to enable the :valid and :invalid pseudo selectors
 
-## Utilities
+## Tools
 
 * [css-to-radium](https://www.npmjs.com/package/css-to-radium) - Radium migration CLI, converts CSS to Radium-compatible JS objects
 * [radium-loader](https://www.npmjs.com/package/radium-loader) - Webpack loader that transforms a stylesheet into a Radium-compatible JS object
