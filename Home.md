@@ -3,7 +3,7 @@
 ## Frameworks / Starter kits
 
 * [radium-normalize](https://www.npmjs.com/package/radium-normalize) - Normalize.css for Radium
-* [radium-starter](https://www.npmjs.com/package/radium-starter) - Minimum viable layer on top of HTML/CSS
+* [radium-starter](https://mvila.github.io/radium-starter/) - Minimum viable layer on top of HTML/CSS
 
 ## Components
 
